@@ -1,0 +1,365 @@
+*{
+   box-sizing: border-box;
+   margin: 5px;
+   background-color: none;
+
+}
+/* 1 rem =16px*/
+
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: lightgray;
+    border-radius: 12px;
+}
+
+.BANNER{
+    margin-top: 15px;
+}
+.BANNER img{
+    width: 100%;
+    height: 800px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.BANNER h1{
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 35px;
+
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: auto;
+    margin-left: 2px;
+    gap:5px;
+}
+.logo img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50px;
+    display: block;
+}
+.logo .title{
+    margin: 0;
+    font-size: 38px;
+    font-weight: 600;
+    width: auto;
+    letter-spacing: 0.5px;
+    font-family:'Times New Roman', Times, serif;
+}
+.logo .tagline{
+    font-size: 20px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 1.3rem;
+    margin-left: 80px;
+    margin: 0;
+}
+nav a{
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    background-color:rgb(28, 28, 66)  ;
+    color: beige;
+}
+nav ul a :hover{
+    color:lightgray;
+
+}
+
+.outlay h2{
+    text-align: center;
+    font-size: 50px;
+}
+.Main p{
+    text-align: center;
+    font-size: 25px;
+    line-height: 1.5;
+}
+.core .left video {
+    text-align: left;
+    width: 100%;
+    height: auto;
+} 
+
+.core{
+  display: flex;
+  gap: 150px;
+  text-align: center;
+}
+
+.core h1{
+    font-weight: 500px;
+    justify-content: center;
+    font-size: xx-large;
+    margin-top: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: rgb(28, 28, 66)
+}
+
+.core .right{
+    justify-content: space-around;
+    line-height: 1.5;
+}
+
+.sign-in h3{
+    width: 60%;
+    font-size: xx-large;
+    gap: 100px;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    display: block;
+
+}
+
+footer{
+    background-color: lightgray;  
+    color: blue;
+    padding: 0px 0px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+footer h2{
+    margin-bottom: 20px;
+    font-size: x-large;
+
+}
+footer p{
+    line-height: 1.5;
+    font-size: x-large;
+
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+
+
+}
+footer ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: x-large;
+}
+footer ul li a:hover{
+    color: blue;
+}
+.mission, .vision, .story, .team, .founder{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: beige;
+    border-radius: 12px;
+    padding: 20px 20px;
+    margin-bottom: 5px;
+    gap: 100px;
+}
+.mission .right img, .vision .left img, .story .right img, .team .left img, .founder .left img{
+    height: 500px;
+    width: 500px;
+    margin-left: 50px;
+    border-radius: 12px;
+
+
+    
+}
+.mission .left h2, .vision .right h2, .story .left h2, .team .right h2, .founder .right h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: brown;
+}
+.mission .left p, .vision .right p, .story .left p, .team .right p, .founder .right p{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    margin-top: auto;
+
+}
+ol li p{
+     font-size: 20px;
+     text-align: center;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     list-style-type: none;
+     list-style: none;
+}
+div video{
+    border-radius: 12px;
+    margin-left: 50px;
+    height: 70vh;
+}
+
+ h1{
+    font-size: px;
+    text-align: center ;
+    font-weight: 500px;
+    margin-bottom: px;
+    margin-top: 70px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.items{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    text-align: center;
+
+    
+}
+.items img{
+    width: 500px;
+    height: 70vh;
+    border-radius: 12px;
+}
+div h3{
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+
+}
+div p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.sign-in h3{
+    text-align: center;
+    margin-left: 300px;
+    color: rgb(28, 28, 66);
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 80px;
+    font-family: 'Times New Roman', Times, serif;
+
+
+
+}
+/*input, .Sign In, form .button{
+    display: block;
+    margin:auto ;
+    width: 40%;
+    padding: 15px;
+    margin-bottom: 7px;
+    border-radius: 12px;
+    border: 1px solid rgb(28, 28, 66);   
+}
+form .button{
+    display: block;
+    margin: auto;
+}
+select{
+    width: 40%;
+    margin-bottom: 7px;
+    margin-left: 460px;
+    padding: 15px;
+    border-radius: 12px;
+
+}*/
+h1{
+    margin-top: 100px;
+}
+.information {
+    text-align: center;
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.0;
+}
+.reach p{
+    text-align: center;
+    line-height: 1.0;
+    color: blue;
+
+}
+.contacts p{
+    text-align: center;
+    line-height: 1.0;
+    margin-bottom: 50px;
+
+}
+.contacts h4{
+    text-align: center;
+    line-height: 1.0;
+
+}
+
+
+
+@media(  max-width: 900px ){
+    *{
+        font-size: 16px;
+    }
+    
+    nav ul{
+        display: block;
+        margin-left: 0;
+        gap: 12px;   
+    }
+    .nav a{
+        padding: 6px 8px;
+    }
+    .core{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .core .left, .core .vid {
+        width: 90%;
+        align-items: center;
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .logo{
+        display: flex;
+        align-items: left;
+        justify-content: space-between;
+        width: auto;
+        margin-left: 1px;
+        gap:3px;
+    }
+    .logo img{
+        height: auto;
+        width: 40%;
+        border-radius: 40px;
+        display: block;
+    }
+    .mission .right img, .vision .left img, .story .right img, .team .left img, .founder .left img{
+        height: 70vh;
+        width: 100%;
+        margin-left: 20px;
+        border-radius: 12px; 
+    }
+    div video{
+        border-radius: 12px;
+        align-items: center;
+        height: auto;
+        width: 90%;
+    }
+    .items{
+        display: block;
+        width: 100%;
+        text-align: center;
+        height: auto;
+        line-height: 0.8;
+      
+    }
+    .items img{
+        width: 100%;
+        height: 70vh;
+        border-radius: 12px;
+    
+    }
+}
